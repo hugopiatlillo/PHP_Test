@@ -36,7 +36,6 @@ No backend endpoint or email provider was specified in the assessment, so this v
 The site is served from the repository root on the `main` branch:
 
 - Live URL: https://hugopiatlillo.github.io/PHP_Test/
-- `.nojekyll` disables Jekyll processing so every file is published as-is.
 
 To enable it on a fresh repository: **Settings** → **Pages** → **Build and deployment**,
 source **Deploy from a branch**, branch `main`, folder `/ (root)`.
@@ -50,6 +49,7 @@ Each push to `main` republishes the site after about a minute.
 ## When the URL changes
 
 The absolute URLs in `index.html` must match the deployed origin:
+
 - the canonical link
 - `og:url`
 - `og:image`
